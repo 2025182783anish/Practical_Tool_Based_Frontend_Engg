@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+
+    <style>
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            color: #444444; /* dark gray */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Web Development</h1>
+
+    <p>
+        I want to learn web development so I can create modern and interactive websites.
+    </p>
+
+    <p>
+        Building websites allows me to express creativity while learning valuable technical skills.
+    </p>
+
+</body>
+</html>
